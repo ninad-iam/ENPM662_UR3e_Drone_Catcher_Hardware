@@ -137,3 +137,36 @@ Q: Quit
 
 The physical hardware demonstration used g_path_final.csv.
 Live camera tracking is intended for simulation only.
+
+## Final Hardware Demonstration
+
+The physical UR3e executed the prerecorded trajectory
+stored in g_path_final.csv.
+
+### Trajectory Validation
+
+| Parameter | Result |
+|---|---:|
+| Recorded samples | 376 |
+| Original duration | 18.75 s |
+| Maximum joint speed | 0.07136 rad/s |
+| Nominal tool height | 0.545 m |
+| Cartesian path length | 134.14 mm |
+| X-axis range | 40.65 mm |
+| Y-axis range | 28.09 mm |
+| Configured trajectory checks | Passed |
+
+These values were calculated from the recorded CSV
+using UR3e forward kinematics.
+
+### Demonstration Videos
+
+[Gazebo Simulation and Physical UR3e Demonstration](https://drive.google.com/drive/folders/1Eb3VD6AnFYA5E9xkQV4Iynq8PDPV_6p6?usp=sharing)
+
+### Team Members
+
+- Ninad Deshmukh
+- Rowan Wiles
+- Preyansh Patel
+
+University of Maryland - ENPM662
